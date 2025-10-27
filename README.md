@@ -15,9 +15,9 @@ Create your .env file with following:
 TWILIO_ACCOUNT_SID = ""
 TWILIO_AUTH_TOKEN= ""
 
-# OpenAI API Key (will be loaded from system environment)
-# If not set in system, add it here:
-# OPENAI_API_KEY=your_openai_api_key_here
+## OpenAI API Key (will be loaded from system environment)
+## If not set in system, add it here:
+## OPENAI_API_KEY=your_openai_api_key_here
 ''''''
 
 # My Twilio phone number ---- +19208755561
